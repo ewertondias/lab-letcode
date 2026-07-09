@@ -39,6 +39,7 @@ See the topic list and progress in [`PROGRESS.md`](./PROGRESS.md).
 **Before evaluating a submitted solution:**
 
 - Compile and run the `.java` files (`javac` / `java`) to confirm the solution actually builds and behaves as expected — don't grade code that doesn't compile without saying so explicitly.
+- **Gate check before grading:** if the solution has critical issues — a mandatory requirement missing, a business rule not respected, or a bug that breaks the expected behavior — do **not** write a grade/`EVALUATION.md` yet. Instead, clearly point out *what* is wrong and *where* (which class/method/rule), without revealing the fix or giving away the solution, and ask to keep working on it. Only move on to a full evaluation once the mandatory requirements are actually met.
 - Review the solution qualitatively against the criteria listed in that challenge's `CHALLENGE.md`.
 - Write an `EVALUATION.md` in the challenge folder with a grade and feedback structured as: **o que foi ótimo**, **o que foi bom**, **o que poderia ser melhor**.
 - After grading, share an alternative solution/approach for comparison (not necessarily "better", just another design perspective).

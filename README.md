@@ -34,6 +34,9 @@ See the topic list and progress in [`PROGRESS.md`](./PROGRESS.md).
 - Check [`PROGRESS.md`](./PROGRESS.md) to see the current level and which topics are still pending at that level.
 - If the topic wasn't specified by the user, ask which topic (among the pending ones for the current level) to use next.
 - Write the `CHALLENGE.md` with an explicit **"Evaluation criteria"** section, so the grading criteria are known upfront.
+- Describe the desired **outcome/behavior**, not the technique/implementation to use — never name the specific pattern, principle, data type/structure, or Java feature expected (e.g. ask for "the rest of the system shouldn't need to know the account's concrete type", not "using inheritance/polymorphism"; ask for "a document field", not "can be a simple `String`"). Naming the technique or type gives away the answer; the point of the challenge is letting the solver choose, and evaluating whether that choice was appropriate.
+- When listing required capabilities/operations, describe them in plain language (e.g. "deposit, withdraw, transfer, and balance inquiry") — never as method signatures (`depositar(valor)`, `sacar(valor)`, etc.). Naming the method and its parameters gives away the design; let the solver decide the method names, signatures, and how operations are exposed.
+- A topic doesn't need to be picked just once per level — several challenges can be done for the same topic/level before moving to the next one.
 - Register the new challenge as "In progress" in the `PROGRESS.md` history table.
 
 **Before evaluating a submitted solution:**
@@ -43,7 +46,7 @@ See the topic list and progress in [`PROGRESS.md`](./PROGRESS.md).
 - Review the solution qualitatively against the criteria listed in that challenge's `CHALLENGE.md`.
 - Write an `EVALUATION.md` in the challenge folder with a grade and feedback structured as: **o que foi ótimo**, **o que foi bom**, **o que poderia ser melhor**.
 - After grading, share an alternative solution/approach for comparison (not necessarily "better", just another design perspective).
-- Update the challenge's row in `PROGRESS.md`'s history table (grade, date) and tick it off the level checklist.
+- Update the challenge's row in `PROGRESS.md`'s history table (grade, date) and increment that topic/level's count in the progress table.
 
 **General evaluation dimensions (in addition to each challenge's own "Evaluation criteria" section):**
 
